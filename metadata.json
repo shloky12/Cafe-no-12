@@ -1,0 +1,6 @@
+{
+  "name": "Cafe at No 12 Ltd",
+  "description": "Cozy independent café in Dringhouses, York serving specialty coffee, breakfasts, sourdough toasts, homemade cakes, and fresh daily salad boxes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
